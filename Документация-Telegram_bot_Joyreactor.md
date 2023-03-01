@@ -34,13 +34,18 @@ python main.py
 Первая команда боту
 
 <img src="https://github.com/vtheobal/telegram_bot_joyreactor/blob/main/wiki/start.gif" width=30% height=30%>
+-----
 
+### `/help`
+Разворачивает панельку с кнопка (опционально).
+
+<img src="https://github.com/vtheobal/telegram_bot_joyreactor/blob/main/wiki/help.gif" width=30% height=30%>
 -----
 
 ### `/list`
 Выводит список ваших тегов/авторов, по которым бот мониторит посты.
 
-<img src="" width=30% height=30%>
+<img src="https://github.com/vtheobal/telegram_bot_joyreactor/blob/main/wiki/list.gif" width=30% height=30%>
 -----
 
 ### `/add`
@@ -49,8 +54,7 @@ python main.py
 <img src="https://github.com/vtheobal/telegram_bot_joyreactor/blob/main/wiki/add.gif" width=30% height=30%>
 -----
 
-
-### `/remote`
+### `/remove`
 Удаляет тег/автора из вашей библиотеки.
 
 <img src="https://github.com/vtheobal/telegram_bot_joyreactor/blob/main/wiki/remove.gif" width=30% height=30%>
@@ -66,12 +70,6 @@ python main.py
 Выгружает конкретный пост по тегу/автору, который вы ему пришлёте в ответном сообщении.
 
 <img src="https://github.com/vtheobal/telegram_bot_joyreactor/blob/main/wiki/one_post.gif" width=30% height=30%>
------
-
-### `/help`
-Разворачивает панельку с кнопка (опционально).
-
-<img src="" width=30% height=30%>
 -----
 
 ### `/go`
