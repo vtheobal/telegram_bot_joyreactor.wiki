@@ -32,7 +32,7 @@ python main.py
 
 ### `/list`
 Выводит список ваших тегов/авторов, по которым бот мониторит посты.
-[команда start](https://disk.yandex.ru/i/69RnKSx3kktneQ)
+[команда start](https://github.com/vtheobal/telegram_bot_joyreactor/blob/main/wiki/video_2023-03-01_15-47-14.mp4)
 
 ### `/add`
 Добавляет новый тег/автора в вашу библиотеку тегов/авторов.
