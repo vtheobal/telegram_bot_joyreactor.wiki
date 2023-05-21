@@ -16,6 +16,11 @@
 - requests
 - BeautifulSoup4
 - pyTelegramBotAPI
+- cfscrape
+
+```bash
+pip install requests BeautifulSoup4 pyTelegramBotAPI cfscrape
+```
 
 Также вам необходимо отредактировать config файл, а конкретнее telegram token.
 
